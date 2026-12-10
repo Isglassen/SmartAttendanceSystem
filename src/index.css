@@ -1,1 +1,10 @@
 @import "tailwindcss";
+@theme {
+	--color-brand: #234FC3;
+	--color-brand-dark: #2142A6;
+	--color-interact-surface: #edf3ff;
+	--color-interact-surface-hover: #dbe6ff;
+	--color-text-primary: #13233F;
+	--font-sans: "Inter", sans-serif;
+	--radius-button: 4px;
+}
