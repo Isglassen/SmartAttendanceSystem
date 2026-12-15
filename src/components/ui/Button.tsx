@@ -1,7 +1,7 @@
 export type ButtonStyle = 'primary' | 'secondary';
 
 export interface ButtonProps {
-	children: string;
+	children: string; // Label
 	onClick?: () => void;
 	style?: ButtonStyle;
 	className?: string;
