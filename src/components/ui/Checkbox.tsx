@@ -11,7 +11,7 @@ export default function Checkbox({ checked, setChecked, children: label, width =
 	const checkedClass = sharedClass + " bg-brand border-[1.2px] border-brand";
 
 	return (
-		<label className={`flex items-center gap-2 font-regular text-[14px] cursor-pointer ${width}`}>
+		<label className={`flex items-center gap-2 font-normal text-[14px] cursor-pointer ${width}`}>
 			<input
 				type="checkbox"
 				checked={checked}

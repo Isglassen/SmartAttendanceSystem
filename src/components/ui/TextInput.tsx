@@ -5,7 +5,7 @@ export interface TextInputProps {
 	type?: 'text' | 'password' | 'email';
 	placeholder?: string;
 	id?: string; // For use with labels and accessibility.
-	radius?: string; // Optional tailwind radius value, default to button rounded-radius variable
+	radius?: string; // Optional tailwind radius value, default to button rounded;
 	width?: string; // Optional tailwind width value, default to w-auto;
 }
 
@@ -17,7 +17,7 @@ export default function TextInput({ value, onChange, type = 'text', id, children
 			placeholder={placeholder}
 			id={id}
 			onChange={(e) => onChange(e.target.value)}
-			className={`px-3.5 py-2.5 ${radius} text-[18px] border-[1px] border-[#6B7280] focus:outline-none focus:border-brand w-full`}
+			className={`px-3.5 py-2.5 ${radius} text-[18px] font-normal border-[1px] border-[#6B7280] focus:outline-none focus:border-brand w-full`}
 		/>
 	)
 
