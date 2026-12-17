@@ -18,6 +18,6 @@ export default function Button({ children, style = 'primary', onClick = () => { 
 		<button
 			onClick={onClick}
 			className={`px-4 py-3 ${radius} text-[18px] ${width} ${BUTTON_STYLES[style]}`}
-		>{children}</ button>
+		>{children}</button>
 	)
 }
